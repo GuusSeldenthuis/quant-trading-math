@@ -1,4 +1,4 @@
-[Home](../../README.md) · Level 8 of 10
+[Home](../../README.md) · Level 8
 
 # Level 8 · Portfolio and risk
 
@@ -172,4 +172,4 @@ correct working step by step, and give a short tip. Use small numbers.
 After all 5, tell me which one to review first.
 ```
 
-[Previous: Level 7](../07-derivatives/README.md) · [Next: Level 9](../09-microstructure-and-execution/README.md)
+[Previous: Level 5](../05-time-series/README.md) · [Next: Level 9](../09-microstructure-and-execution/README.md)

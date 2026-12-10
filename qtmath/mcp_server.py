@@ -3,11 +3,9 @@
 Run it with ``qtmath-mcp`` (or ``python -m qtmath.mcp_server``). It speaks the
 Model Context Protocol over stdio and has no dependencies beyond qtmath itself.
 
-Every public function from the ten level modules (and ``check_strategy``) becomes one tool. The tool's
+Every public function from the five level modules (and ``check_strategy``) becomes one tool. The tool's
 description is the function's docstring, and its input schema comes from the
 signature, so the AI sees the same formula, units and examples a human does.
-Functions that take a Python callable (``gradient_descent``, ``jensen_gap``)
-cannot be sent as JSON and are left out.
 """
 
 from __future__ import annotations
@@ -24,13 +22,8 @@ import numpy as np
 
 from . import (
     check,
-    level01_probability,
     level02_statistics,
-    level03_linear_algebra,
-    level04_calculus_optimization,
     level05_time_series,
-    level06_stochastic_calculus,
-    level07_derivatives,
     level08_portfolio_risk,
     level09_microstructure,
     level10_research_ml,
@@ -41,13 +34,8 @@ SERVER_NAME = "quant-trading-math"
 SERVER_VERSION = "1.2.0"
 
 LEVELS = [
-    (1, "Probability", level01_probability),
     (2, "Statistics", level02_statistics),
-    (3, "Linear algebra", level03_linear_algebra),
-    (4, "Calculus and optimization", level04_calculus_optimization),
     (5, "Time series", level05_time_series),
-    (6, "Stochastic calculus", level06_stochastic_calculus),
-    (7, "Derivatives", level07_derivatives),
     (8, "Portfolio and risk", level08_portfolio_risk),
     (9, "Microstructure and execution", level09_microstructure),
     (10, "Research and ML", level10_research_ml),

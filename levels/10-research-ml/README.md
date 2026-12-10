@@ -1,4 +1,4 @@
-[Home](../../README.md) · Level 10 of 10
+[Home](../../README.md) · Level 10
 
 # Level 10 · Research and machine learning
 
@@ -187,7 +187,7 @@ Worked example with the transition matrix $A = \begin{pmatrix} 0.9 & 0.1 \\ 0.2 
 
 1. Expected stay in state 1: $1/(1 - 0.9) = 10$ bars. State 2: $1/(1 - 0.8) = 5$ bars.
 2. Long-run share of time: $\pi = (2/3,\; 1/3)$, because $\pi A = \pi$.
-3. Each new return updates the state probabilities with Bayes' rule (level 1).
+3. Each new return updates the state probabilities with Bayes' rule.
 
 **Interview.** How do you avoid look-ahead when labeling regimes?
 

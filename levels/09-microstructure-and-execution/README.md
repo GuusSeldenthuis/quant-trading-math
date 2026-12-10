@@ -1,4 +1,4 @@
-[Home](../../README.md) · Level 9 of 10
+[Home](../../README.md) · Level 9
 
 # Level 9 · Microstructure and execution
 *where the edge leaks out*

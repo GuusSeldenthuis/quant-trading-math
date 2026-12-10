@@ -37,8 +37,8 @@ def test_handshake_and_tool_list():
     assert "tools" in info["capabilities"]
     tools = out[2]["result"]["tools"]
     names = {t["name"] for t in tools}
-    assert len(tools) >= 140
-    assert {"black_scholes_call", "delta", "kelly_bet_fraction", "mid_price", "bayes_rule"} <= names
+    assert len(tools) >= 70
+    assert {"sharpe_t_stat", "half_life", "kelly_bet_fraction", "mid_price", "check_strategy"} <= names
     for t in tools:
         assert t["description"]
         assert t["inputSchema"]["type"] == "object"
@@ -48,15 +48,15 @@ def test_handshake_and_tool_list():
 def test_calls_match_the_library():
     out = _session(
         INIT, READY,
-        call(2, "black_scholes_call", S=100, K=100, r=0.05, sigma=0.2, T=1),
+        call(2, "sharpe_t_stat", sharpe=0.2, periods=36),
         call(3, "kelly_bet_fraction", p=0.55),
-        call(4, "round_trip_return", returns=[0.5, -0.5]),
+        call(4, "half_life", lam=-0.05),
         call(5, "mid_price", bid=99.0, ask=101.0),
     )
     value = lambda i: json.loads(out[i]["result"]["content"][0]["text"])
-    assert value(2) == pytest.approx(10.4506, abs=1e-4)
+    assert value(2) == pytest.approx(1.2)
     assert value(3) == pytest.approx(0.10)
-    assert value(4) == pytest.approx(-0.25)
+    assert value(4) == pytest.approx(13.513, abs=1e-3)
     assert value(5) == pytest.approx(100.0)
     assert not any(out[i]["result"]["isError"] for i in (2, 3, 4, 5))
 

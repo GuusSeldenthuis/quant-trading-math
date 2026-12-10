@@ -1,4 +1,4 @@
-[Home](../../README.md) · Level 5 of 10
+[Home](../../README.md) · Level 5
 
 # Level 5 · Time series
 
@@ -202,4 +202,4 @@ and tell me which formula to review at the end.
 
 ---
 
-[Previous: Level 4](../04-calculus-optimization/README.md) · [Next: Level 6](../06-stochastic-calculus/README.md)
+[Previous: Level 2](../02-statistics/README.md) · [Next: Level 8](../08-portfolio-risk/README.md)

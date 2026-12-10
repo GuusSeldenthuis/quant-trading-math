@@ -1,4 +1,4 @@
-[Home](../../README.md) · Level 2 of 10
+[Home](../../README.md) · Level 2
 
 # Level 2 · Statistics
 
@@ -210,4 +210,4 @@ number questions, then harder "why" questions. Keep a score out of 5
 and tell me which formula to review. Use plain words.
 ```
 
-[Previous: Level 1](../01-probability/README.md) · [Home](../../README.md) · [Next: Level 3](../03-linear-algebra/README.md)
+[Home](../../README.md) · [Next: Level 5](../05-time-series/README.md)

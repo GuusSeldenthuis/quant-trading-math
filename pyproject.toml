@@ -5,13 +5,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "quant-trading-math"
 version = "1.2.0"
-description = "The math behind quant trading bots: 10 levels, 50 formulas, tested Python functions for any trading system."
+description = "The core math behind trading bots: statistics, time series, risk, execution and backtest research as tested Python functions."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.10"]
 authors = [{name = "51bodila"}]
-keywords = ["quant", "trading", "finance", "math", "black-scholes", "kelly", "sharpe", "backtesting", "mcp", "claude", "cursor"]
+keywords = ["quant", "trading", "math", "kelly", "sharpe", "backtesting", "risk", "mcp"]
 
 [project.optional-dependencies]
 dev = ["pytest>=7"]
