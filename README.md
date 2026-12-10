@@ -50,8 +50,6 @@ It is a statistical check, not proof. It cannot see look-ahead bias, costs you f
 
 The level numbers are kept from the original so file and module names still match. All 25 formulas are also in [`data/formulas.csv`](data/formulas.csv).
 
-> **Note on 9.5 Avellaneda-Stoikov:** the worked example on the level page uses σ = 2 for the reservation price and σ = 0.02 for the spread. Check your own units before porting it.
-
 ## Use it from an AI agent (MCP)
 
 `qtmath-mcp` serves every public function (77 tools) over the Model Context Protocol, so an agent calls a tested function instead of doing the arithmetic itself:
